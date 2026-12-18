@@ -2,9 +2,13 @@
 
 ClinTrialFinder is a tool for downloading, filtering, analyzing, and ranking clinical trials from ClinicalTrials.gov. It uses GPT-4.1-mini for eligibility scoring, Perplexity AI for evidence lookup, and suitability-based ranking to help patients and caregivers explore relevant clinical trials. The tool accepts natural language descriptions of conditions (e.g. "early stage breast cancer in women over 50") and evaluates them against trials' titles and inclusion criteria to find relevant matches, then checks each trial against recent medical literature.
 
-## 🌐 Web App
+## Project Status
 
-Try ClinTrialFinder at [clintrialfinder.info](http://clintrialfinder.info) — paste a patient description and get ranked trials with evidence summaries. No setup required.
+This repository contains the open-source research version of ClinTrialFinder.
+
+Development continues in the active web product, which features a guided questionnaire, AI-powered eligibility assessment, and evidence-informed clinical trial ranking.
+
+**Try the live application at [clintrialfinder.info](https://clintrialfinder.info).**
 
 ## Features
 
